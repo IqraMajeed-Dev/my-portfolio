@@ -321,6 +321,22 @@
   transform: translateY(-1px);
 }
 
+.whatsapp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  background: rgba(37, 211, 102, 0.15);
+  border-color: rgba(37, 211, 102, 0.4);
+  color: #25d366;
+}
+
+.whatsapp-pill:hover {
+  background: #25d366;
+  border-color: #25d366;
+  color: #ffffff;
+}
+
 /* Input Form */
 .chatbot-input-container {
   display: flex;

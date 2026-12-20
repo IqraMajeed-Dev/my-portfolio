@@ -1,24 +1,48 @@
 import React, { useState } from "react";
 import "./Contact.css";
-import { FaEnvelope, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperPlane, FaCheckCircle } from "react-icons/fa";
+import { FaEnvelope, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperPlane, FaCheckCircle, FaWhatsapp } from "react-icons/fa";
 import { Mail, Phone, MessageSquare, Send } from "lucide-react";
+
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/techno.engineerx@gmail.com";
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: "", email: "", subject: "", message: "" });
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSending, setIsSending] = useState(false);
+  const [error, setError] = useState("");
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.message) return;
-    setIsSubmitted(true);
-    setTimeout(() => {
-      setIsSubmitted(false);
+    setIsSending(true);
+    setError("");
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject || "Portfolio Contact",
+          message: formData.message,
+          _subject: `Portfolio Contact: ${formData.subject || formData.name}`,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+      if (!res.ok) throw new Error("Request failed");
+      setIsSubmitted(true);
       setFormData({ name: "", email: "", subject: "", message: "" });
-    }, 4000);
+      setTimeout(() => setIsSubmitted(false), 4000);
+    } catch {
+      setError("Message could not be sent. Please email techno.engineerx@gmail.com directly.");
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -37,8 +61,25 @@ const Contact = () => {
             </div>
             <div>
               <h4>Email Me</h4>
-              <a href="mailto:iqramajeed.dev@gmail.com" className="contact-link">
-                iqramajeed.dev@gmail.com
+              <a href="mailto:techno.engineerx@gmail.com" className="contact-link">
+                techno.engineerx@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div className="contact-card">
+            <div className="contact-icon-bg">
+              <FaWhatsapp size={20} />
+            </div>
+            <div>
+              <h4>WhatsApp / Phone</h4>
+              <a
+                href="https://wa.me/923096032412"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact-link"
+              >
+                +92 309 6032412
               </a>
             </div>
           </div>
@@ -150,8 +191,10 @@ const Contact = () => {
                 ></textarea>
               </div>
 
-              <button type="submit" className="btn btn-primary submit-btn">
-                <Send size={16} /> Send Message
+              {error && <p className="form-error">{error}</p>}
+
+              <button type="submit" className="btn btn-primary submit-btn" disabled={isSending}>
+                <Send size={16} /> {isSending ? "Sending..." : "Send Message"}
               </button>
             </form>
           )}

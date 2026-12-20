@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './Chatbot.css';
+import { FaWhatsapp } from 'react-icons/fa';
 import { 
   Bot, 
   Send, 
@@ -8,6 +9,24 @@ import {
   Sparkles, 
   User
 } from 'lucide-react';
+
+const WHATSAPP_NUMBER = "923096032412";
+const OWNER_EMAIL = "techno.engineerx@gmail.com";
+
+const forwardToOwner = (text) => {
+  fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      _subject: "New Live Chat Message from Portfolio",
+      name: "Website Chat Visitor",
+      email: "noreply@portfolio.chat",
+      message: text,
+      _template: "table",
+      _captcha: "false",
+    }),
+  }).catch(() => {});
+};
 
 const INITIAL_MESSAGES = [
   {
@@ -68,7 +87,7 @@ const Chatbot = () => {
     }
 
     if (q.includes('contact') || q.includes('hire') || q.includes('email') || q.includes('reach') || q.includes('linkedin') || q.includes('github')) {
-      return `📫 **Get in Touch with Iqra Majeed:**\n\n• **Email**: iqramajeed.dev@gmail.com\n• **GitHub**: [github.com/IqraMajeed-Dev](https://github.com/IqraMajeed-Dev)\n• **LinkedIn**: [linkedin.com/in/iqra-majeed-dev](https://www.linkedin.com/in/iqra-majeed-dev)\n• **Location**: Lahore, Pakistan\n\nFeel free to send a message directly using the Contact form on this page!`;
+      return `📫 **Get in Touch with Iqra Majeed:**\n\n• **Email**: techno.engineerx@gmail.com\n• **WhatsApp / Call**: +92 309 6032412 ([wa.me/923096032412](https://wa.me/923096032412))\n• **GitHub**: [github.com/IqraMajeed-Dev](https://github.com/IqraMajeed-Dev)\n• **LinkedIn**: [linkedin.com/in/iqra-majeed-dev](https://www.linkedin.com/in/iqra-majeed-dev)\n• **Location**: Lahore, Pakistan\n\nFeel free to send a message directly using the Contact form on this page!`;
     }
 
     return `Thank you for asking! Iqra Majeed is a **Full Stack & .NET Developer** with expertise in **C#, ASP.NET Core, SQL Server, React.js, and Django**.\n\nYou can ask about her **.NET projects**, **skills**, **internships**, or click one of the suggested prompts below! 😊`;
@@ -87,6 +106,7 @@ const Chatbot = () => {
     setMessages((prev) => [...prev, userMessage]);
     setInput('');
     setIsTyping(true);
+    forwardToOwner(textToSend.trim());
 
     setTimeout(() => {
       const replyText = generateBotReply(textToSend);
@@ -238,6 +258,17 @@ const Chatbot = () => {
                 {prompt.label}
               </button>
             ))}
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                [...messages].reverse().find((m) => m.sender === "user")?.text ||
+                "Hello Iqra, I'd like to connect with you."
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="prompt-pill whatsapp-pill"
+            >
+              <FaWhatsapp size={14} /> Chat on WhatsApp
+            </a>
           </div>
 
           {/* Input Form */}

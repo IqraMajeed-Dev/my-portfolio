@@ -71,7 +71,7 @@ const Hero = () => {
                 <FaLinkedin size={20} />
               </a>
               <a
-                href="mailto:iqramajeed.dev@gmail.com"
+                href="mailto:techno.engineerx@gmail.com"
                 className="social-card"
                 title="Send Email"
               >

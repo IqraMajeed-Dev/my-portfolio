@@ -44,7 +44,7 @@ const Footer = () => {
             <a href="https://www.linkedin.com/in/iqra-majeed-dev" target="_blank" rel="noreferrer" title="LinkedIn">
               <FaLinkedin size={18} />
             </a>
-            <a href="mailto:iqramajeed.dev@gmail.com" title="Email">
+            <a href="mailto:techno.engineerx@gmail.com" title="Email">
               <FaEnvelope size={16} />
             </a>
           </div>
