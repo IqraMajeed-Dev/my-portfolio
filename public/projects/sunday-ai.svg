@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="botGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)" rx="16" />
+  
+  <rect x="50" y="40" width="700" height="370" rx="12" fill="#0b1329" stroke="#1e293b" stroke-width="2"/>
+  <path d="M 50 52 A 12 12 0 0 1 62 40 L 738 40 A 12 12 0 0 1 750 52 L 750 75 L 50 75 Z" fill="#0f172a"/>
+  <circle cx="75" cy="57" r="5" fill="#ef4444"/>
+  <circle cx="92" cy="57" r="5" fill="#f59e0b"/>
+  <circle cx="109" cy="57" r="5" fill="#10b981"/>
+  <text x="140" y="62" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="700">Sunday AI — Assistant Chatbot Engine</text>
+
+  <!-- Chat Messages -->
+  <rect x="80" y="100" width="380" height="55" rx="12" fill="#1e293b"/>
+  <text x="100" y="125" fill="#94a3b8" font-family="sans-serif" font-size="11">USER</text>
+  <text x="100" y="142" fill="#f8fafc" font-family="sans-serif" font-size="13">Generate an ASP.NET Core REST API controller for inventory management.</text>
+
+  <rect x="340" y="175" width="410" height="120" rx="12" fill="url(#botGlow)"/>
+  <text x="360" y="200" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">SUNDAY AI BOT</text>
+  <text x="360" y="222" fill="#f0f9ff" font-family="monospace" font-size="12">[ApiController] [Route("api/[controller]")]</text>
+  <text x="360" y="242" fill="#f0f9ff" font-family="monospace" font-size="12">public class InventoryController : ControllerBase { ... }</text>
+  <text x="360" y="265" fill="#e0f2fe" font-family="sans-serif" font-size="11">✔ Generated in 120ms with OpenAI GPT-4 API</text>
+
+  <rect x="80" y="315" width="420" height="55" rx="12" fill="#1e293b"/>
+  <text x="100" y="340" fill="#94a3b8" font-family="sans-serif" font-size="11">USER</text>
+  <text x="100" y="357" fill="#f8fafc" font-family="sans-serif" font-size="13">What database framework did you use?</text>
+</svg>

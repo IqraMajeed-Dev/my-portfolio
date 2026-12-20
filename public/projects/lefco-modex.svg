@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bgG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0d1627;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#d97706;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="purpG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" fill="url(#bgG)" rx="12"/>
+
+  <!-- Navbar -->
+  <rect x="20" y="20" width="760" height="44" rx="8" fill="rgba(10,15,30,0.98)" stroke="rgba(217,119,6,0.3)" stroke-width="1"/>
+  <text x="40" y="40" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#f59e0b">LEFCO</text>
+  <text x="40" y="54" font-family="Arial, sans-serif" font-size="8" fill="#78716c">Modex Home &amp; Hospitality</text>
+  <text x="220" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Home</text>
+  <text x="275" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Services</text>
+  <text x="340" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Catering</text>
+  <text x="406" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Hospitality</text>
+  <text x="478" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Gallery</text>
+  <text x="530" y="47" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">About</text>
+  <rect x="600" y="30" width="80" height="24" rx="12" fill="url(#goldGrad)"/>
+  <text x="640" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Admin Panel</text>
+  <rect x="688" y="30" width="72" height="24" rx="12" fill="rgba(217,119,6,0.15)" stroke="rgba(217,119,6,0.3)" stroke-width="1"/>
+  <text x="724" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#f59e0b">Get Quote</text>
+
+  <!-- Hero section -->
+  <rect x="20" y="72" width="760" height="90" fill="rgba(217,119,6,0.06)"/>
+  <text x="400" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="white">Premium Catering &amp; Hospitality Services</text>
+  <text x="400" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">LEFCO &amp; Modex Home — Delivering extraordinary events and dining experiences</text>
+  <text x="400" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#78716c">Corporate Events • Weddings • Private Dining • Hospitality Management</text>
+  <rect x="320" y="148" width="90" height="22" rx="11" fill="url(#goldGrad)"/>
+  <text x="365" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">Our Services</text>
+
+  <!-- Left: Service cards -->
+  <rect x="20" y="172" width="380" height="230" rx="8" fill="rgba(10,15,30,0.95)" stroke="rgba(217,119,6,0.15)" stroke-width="1"/>
+  <text x="36" y="192" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#f59e0b">Our Services</text>
+  
+  <rect x="30" y="200" width="170" height="80" rx="8" fill="rgba(217,119,6,0.08)" stroke="rgba(217,119,6,0.2)" stroke-width="1"/>
+  <text x="115" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="22">🍽</text>
+  <text x="115" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fbbf24">Catering Services</text>
+  <text x="115" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#78716c">Wedding &amp; Corporate</text>
+  <text x="115" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#f59e0b">From PKR 2,500/plate</text>
+
+  <rect x="210" y="200" width="170" height="80" rx="8" fill="rgba(99,102,241,0.08)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <text x="295" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="22">🏨</text>
+  <text x="295" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a5b4fc">Hospitality Mgmt</text>
+  <text x="295" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#64748b">Hotel &amp; Guest Houses</text>
+  <text x="295" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#818cf8">Full-service packages</text>
+
+  <rect x="30" y="290" width="170" height="80" rx="8" fill="rgba(6,182,212,0.08)" stroke="rgba(6,182,212,0.2)" stroke-width="1"/>
+  <text x="115" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="22">🎪</text>
+  <text x="115" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#67e8f9">Event Management</text>
+  <text x="115" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#64748b">Complete event planning</text>
+  <text x="115" y="362" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#22d3ee">50-5000 guests</text>
+
+  <rect x="210" y="290" width="170" height="80" rx="8" fill="rgba(217,119,6,0.08)" stroke="rgba(217,119,6,0.2)" stroke-width="1"/>
+  <text x="295" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="22">🧁</text>
+  <text x="295" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fbbf24">Modex Bakery</text>
+  <text x="295" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#78716c">Custom cakes &amp; desserts</text>
+  <text x="295" y="362" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#f59e0b">Artisan quality</text>
+
+  <!-- Right: Admin panel -->
+  <rect x="414" y="172" width="366" height="230" rx="8" fill="rgba(10,15,30,0.95)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <rect x="414" y="172" width="366" height="30" rx="8" fill="rgba(99,102,241,0.1)"/>
+  <rect x="414" y="188" width="366" height="14" fill="rgba(99,102,241,0.1)"/>
+  <text x="430" y="192" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#a5b4fc">⚙ Admin Control Panel</text>
+
+  <!-- Admin stats row -->
+  <rect x="424" y="210" width="80" height="46" rx="8" fill="rgba(217,119,6,0.1)" stroke="rgba(217,119,6,0.2)" stroke-width="1"/>
+  <text x="464" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#f59e0b">24</text>
+  <text x="464" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#78716c">Services</text>
+  <text x="464" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#f59e0b">Active</text>
+
+  <rect x="514" y="210" width="80" height="46" rx="8" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <text x="554" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#818cf8">156</text>
+  <text x="554" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#64748b">Bookings</text>
+  <text x="554" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#818cf8">This Month</text>
+
+  <rect x="604" y="210" width="80" height="46" rx="8" fill="rgba(37,211,102,0.1)" stroke="rgba(37,211,102,0.2)" stroke-width="1"/>
+  <text x="644" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#34d399">98%</text>
+  <text x="644" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#6ee7b7">Client Sat.</text>
+  <text x="644" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#34d399">Rating</text>
+
+  <rect x="694" y="210" width="76" height="46" rx="8" fill="rgba(6,182,212,0.1)" stroke="rgba(6,182,212,0.2)" stroke-width="1"/>
+  <text x="732" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#22d3ee">12</text>
+  <text x="732" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#67e8f9">Gallery</text>
+  <text x="732" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#22d3ee">Albums</text>
+
+  <!-- Content management rows -->
+  <text x="430" y="272" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#94a3b8">Manage Content</text>
+  
+  <rect x="424" y="280" width="348" height="26" rx="6" fill="rgba(217,119,6,0.07)" stroke="rgba(217,119,6,0.15)" stroke-width="1"/>
+  <text x="436" y="297" font-family="Arial, sans-serif" font-size="10" fill="#fbbf24">🍽 Catering Packages</text>
+  <text x="700" y="297" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#f59e0b">Edit →</text>
+
+  <rect x="424" y="312" width="348" height="26" rx="6" fill="rgba(99,102,241,0.07)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+  <text x="436" y="329" font-family="Arial, sans-serif" font-size="10" fill="#a5b4fc">🏨 Hospitality Services Info</text>
+  <text x="700" y="329" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#818cf8">Edit →</text>
+
+  <rect x="424" y="344" width="348" height="26" rx="6" fill="rgba(6,182,212,0.07)" stroke="rgba(6,182,212,0.15)" stroke-width="1"/>
+  <text x="436" y="361" font-family="Arial, sans-serif" font-size="10" fill="#67e8f9">📸 Gallery &amp; Media Manager</text>
+  <text x="700" y="361" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#22d3ee">Edit →</text>
+
+  <!-- Footer label -->
+  <text x="400" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#f59e0b">LEFCO / Modex Home — Catering &amp; Hospitality Website</text>
+</svg>
