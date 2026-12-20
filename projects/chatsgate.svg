@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1b2a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#25d366;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#128c7e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="420" fill="url(#bgGrad)" rx="12"/>
+  
+  <!-- Grid lines subtle -->
+  <line x1="0" y1="140" x2="800" y2="140" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="0" y1="280" x2="800" y2="280" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="420" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="420" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+
+  <!-- Left Panel - Chat Interface -->
+  <rect x="30" y="30" width="340" height="360" rx="14" fill="rgba(15,25,40,0.95)" stroke="rgba(37,211,102,0.3)" stroke-width="1"/>
+  
+  <!-- Chat Header -->
+  <rect x="30" y="30" width="340" height="52" rx="14" fill="url(#greenGrad)"/>
+  <rect x="30" y="68" width="340" height="14" fill="url(#greenGrad)"/>
+  
+  <!-- WhatsApp icon in header -->
+  <circle cx="58" cy="56" r="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="58" y="61" text-anchor="middle" font-family="Arial" font-size="14" fill="white">W</text>
+  
+  <text x="82" y="52" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">ChatsGate CRM</text>
+  <text x="82" y="68" font-family="Arial, sans-serif" font-size="10" fill="rgba(255,255,255,0.8)">● Online • 3 sessions active</text>
+
+  <!-- Chat bubbles -->
+  <!-- Received message -->
+  <rect x="50" y="98" width="180" height="36" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="62" y="113" font-family="Arial, sans-serif" font-size="10" fill="#e2e8f0">Hello! I'd like to place an order</text>
+  <text x="62" y="127" font-family="Arial, sans-serif" font-size="9" fill="#64748b">10:24 AM</text>
+
+  <!-- Sent message -->
+  <rect x="200" y="148" width="150" height="46" rx="10" fill="rgba(37,211,102,0.2)" stroke="rgba(37,211,102,0.3)" stroke-width="1"/>
+  <text x="212" y="163" font-family="Arial, sans-serif" font-size="10" fill="#86efac">Hi! Welcome to our store.</text>
+  <text x="212" y="177" font-family="Arial, sans-serif" font-size="10" fill="#86efac">How can we help?</text>
+  <text x="212" y="190" font-family="Arial, sans-serif" font-size="9" fill="#64748b">10:25 ✓✓</text>
+
+  <!-- Received -->
+  <rect x="50" y="208" width="160" height="36" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="62" y="223" font-family="Arial, sans-serif" font-size="10" fill="#e2e8f0">Need bulk pricing info</text>
+  <text x="62" y="237" font-family="Arial, sans-serif" font-size="9" fill="#64748b">10:26 AM</text>
+
+  <!-- Template message -->
+  <rect x="180" y="258" width="170" height="56" rx="10" fill="rgba(37,211,102,0.15)" stroke="rgba(37,211,102,0.25)" stroke-width="1"/>
+  <text x="192" y="273" font-family="Arial, sans-serif" font-size="9" fill="#6ee7b7">📋 Template: Bulk Pricing</text>
+  <text x="192" y="288" font-family="Arial, sans-serif" font-size="10" fill="#86efac">Here's our bulk pricing sheet.</text>
+  <text x="192" y="302" font-family="Arial, sans-serif" font-size="10" fill="#86efac">Min. order: 50 units</text>
+  <text x="192" y="314" font-family="Arial, sans-serif" font-size="9" fill="#64748b">10:27 ✓✓</text>
+
+  <!-- Input bar -->
+  <rect x="40" y="354" width="260" height="26" rx="13" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="58" y="371" font-family="Arial, sans-serif" font-size="10" fill="#475569">Type a message...</text>
+  <circle cx="345" cy="367" r="11" fill="url(#greenGrad)"/>
+  <text x="345" y="372" text-anchor="middle" font-family="Arial" font-size="12" fill="white">➤</text>
+
+  <!-- Right Panel - Dashboard Stats -->
+  <rect x="390" y="30" width="380" height="360" rx="14" fill="rgba(15,25,40,0.95)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  
+  <!-- Dashboard Header -->
+  <rect x="390" y="30" width="380" height="46" rx="14" fill="rgba(99,102,241,0.15)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <rect x="390" y="62" width="380" height="14" fill="rgba(99,102,241,0.15)"/>
+  <text x="410" y="58" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">📊 Campaign Dashboard</text>
+
+  <!-- Stat Cards -->
+  <rect x="406" y="94" width="104" height="66" rx="10" fill="rgba(37,211,102,0.1)" stroke="rgba(37,211,102,0.2)" stroke-width="1"/>
+  <text x="458" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#25d366">1,284</text>
+  <text x="458" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#6ee7b7">Messages Sent</text>
+  <text x="458" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#25d366">↑ 12% today</text>
+
+  <rect x="522" y="94" width="104" height="66" rx="10" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <text x="574" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#818cf8">347</text>
+  <text x="574" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#a5b4fc">Contacts</text>
+  <text x="574" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#818cf8">↑ 8 new</text>
+
+  <rect x="638" y="94" width="104" height="66" rx="10" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.2)" stroke-width="1"/>
+  <text x="690" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#fbbf24">94%</text>
+  <text x="690" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#fde68a">Delivery Rate</text>
+  <text x="690" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#fbbf24">Excellent</text>
+
+  <!-- Sessions list -->
+  <text x="406" y="183" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#94a3b8">Active Sessions</text>
+  
+  <rect x="406" y="192" width="348" height="34" rx="8" fill="rgba(37,211,102,0.08)" stroke="rgba(37,211,102,0.15)" stroke-width="1"/>
+  <circle cx="424" cy="209" r="8" fill="rgba(37,211,102,0.3)"/>
+  <circle cx="424" cy="209" r="4" fill="#25d366"/>
+  <text x="440" y="206" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">Session #1 — +92-301-XXXXXXX</text>
+  <text x="440" y="219" font-family="Arial, sans-serif" font-size="9" fill="#64748b">QR Authenticated • 2h active</text>
+  <text x="732" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#25d366">● Live</text>
+
+  <rect x="406" y="232" width="348" height="34" rx="8" fill="rgba(99,102,241,0.08)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+  <circle cx="424" cy="249" r="8" fill="rgba(99,102,241,0.3)"/>
+  <circle cx="424" cy="249" r="4" fill="#818cf8"/>
+  <text x="440" y="246" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e2e8f0">Session #2 — +92-321-XXXXXXX</text>
+  <text x="440" y="259" font-family="Arial, sans-serif" font-size="9" fill="#64748b">QR Authenticated • 45m active</text>
+  <text x="732" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#818cf8">● Live</text>
+
+  <!-- Bulk Campaign -->
+  <text x="406" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#94a3b8">Bulk Campaign Progress</text>
+  <rect x="406" y="293" width="348" height="8" rx="4" fill="rgba(255,255,255,0.08)"/>
+  <rect x="406" y="293" width="290" height="8" rx="4" fill="url(#greenGrad)"/>
+  <text x="762" y="302" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#25d366">83%</text>
+
+  <!-- Tech tags -->
+  <rect x="406" y="316" width="88" height="20" rx="10" fill="rgba(99,102,241,0.15)" stroke="rgba(99,102,241,0.3)" stroke-width="1"/>
+  <text x="450" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#818cf8">ASP.NET Core</text>
+  
+  <rect x="502" y="316" width="60" height="20" rx="10" fill="rgba(37,211,102,0.15)" stroke="rgba(37,211,102,0.3)" stroke-width="1"/>
+  <text x="532" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#25d366">Node.js</text>
+  
+  <rect x="570" y="316" width="52" height="20" rx="10" fill="rgba(251,191,36,0.15)" stroke="rgba(251,191,36,0.3)" stroke-width="1"/>
+  <text x="596" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#fbbf24">SQL Server</text>
+  
+  <rect x="630" y="316" width="52" height="20" rx="10" fill="rgba(56,189,248,0.15)" stroke="rgba(56,189,248,0.3)" stroke-width="1"/>
+  <text x="656" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#38bdf8">REST APIs</text>
+
+  <!-- Title at bottom -->
+  <text x="400" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="url(#greenGrad)" filter="url(#glow)">ChatsGate — WhatsApp CRM &amp; Marketing Automation</text>
+</svg>
